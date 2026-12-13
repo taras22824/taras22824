@@ -13,7 +13,7 @@ I make **Minecraft 1.12.2** mods, addons, and unofficial bugfix forks to improve
 ---
 
 ### 🔗 Links & Contacts
-* **CurseForge:** [taras228224](https://curseforge.com)
-* **Modrinth:** [taras228224](https://modrinth.com)
-* **Telegram:** [@Artki1l](https://t.me)
-* **Discord:** [artkill2](https://discord.com)
+* **CurseForge:** [taras228224]([https://curseforge.com](https://www.curseforge.com/members/taras228224/projects))
+* **Modrinth:** [taras228224](https://modrinth.com/user/taras228224)
+* **Telegram:** [@Artki1l]([https://t.me](https://t.me/Artki1l))
+* **Discord:** [artkill2]([https://discord.com](https://discord.com/users/1528814696889844058))
