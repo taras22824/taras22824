@@ -23,8 +23,8 @@ I make **Minecraft 1.12.2** mods, addons, visual backports, and unofficial bugfi
 
 ### 🔗 Links & Contacts
 * **GitHub:** [taras22824](https://github.com/taras22824)
-* **CurseForge:** [taras22824](https://curseforge.com/members/taras22824/projects)
-* **Modrinth:** [taras22824](https://modrinth.com/user/taras22824)
+* **CurseForge:** [taras228224](https://curseforge.com/members/taras22824/projects)
+* **Modrinth:** [taras228224](https://modrinth.com/user/taras22824)
 * **Telegram:** [@Artki1l](https://t.me/Artki1l)
 * **Discord:** [artkill2](https://discord.com/users/1528814696889844058)
 
