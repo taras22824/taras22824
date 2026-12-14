@@ -8,7 +8,7 @@ I make **Minecraft 1.12.2** mods, addons, visual backports, and unofficial bugfi
 
 #### 📦 Original Mods, Addons & Backports:
 * **[Ruby Legacy](https://curseforge.com/minecraft/mc-addons/ruby-legacy)** — Addon restoring classic content from *Not Just Another Ruby Mod 1.4.4b* for NJARM 2.2c.
-* **[Subaquatic Addon](https://github.com/taras22824/Subaquatic-Addon)** — Addon expanding underwater exploration, blocks, and items for the *Subaquatic* mod.
+* **[Subaquatic Addon](https://github.com/taras22824/Subaquatic-Addon)** — Standalone mod for Minecraft 1.12.2 that brings underwater enchantments, aquatic mechanics, and popping bubble particle effects into the base game without requiring Subaquatic.
 * **[Visible Offhand Legacy](https://github.com/taras22824/Visible-Offhand-Legacy)** — Backports third-person offhand item rendering to 1.12.2.
 * **[Watut Legacy](https://github.com/taras22824/What-Are-They-Up-To-WATUT-Legacy)** — Backports player typing, GUI interaction, and idle sleeping visuals.
 * **[Window Weather](https://github.com/taras22824/Window-Weather-Legacy)** — Backports dynamic rain, snow, frost, and breath condensation on glass.
