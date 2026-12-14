@@ -8,8 +8,8 @@ I create **Minecraft 1.12.2** mods, addons, visual backports, and unofficial bug
 
 #### 📦 Original Mods, Addons & Backports:
 * **[Ruby Legacy](https://curseforge.com/minecraft/mc-addons/ruby-legacy)** — Addon restoring classic content, structures, and music from *Not Just Another Ruby Mod 1.4.4b* for NJARM 2.2c.
-* **[Subaquatic Addon](https://curseforge.com/minecraft/mc-mods/subaquatic-addon)** — Standalone mod bringing underwater mechanics, popping bubble particles, and a combat fishing rod enchantment (Levels I–V).
-* **[Bone Torch Addon](https://curseforge.com/minecraft/mc-mods/bone-torch-addon)** — Compatibility and lighting addon uniting *Realistic Torches*, *Nether Backport*, and *Trials Backport* with bone torches.
+* **[Subaquatic Addon](https://github.com/taras22824/Subaquatic-Addon)** — Standalone mod bringing underwater mechanics, popping bubble particles, and a combat fishing rod enchantment (Levels I–V).
+* **[Bone Torch Addon](https://github.com/taras22824/Bone-Torch-Addon)** — Compatibility and lighting addon uniting *Realistic Torches*, *Nether Backport*, and *Trials Backport* with bone torches.
 * **[Visible Offhand Legacy](https://github.com/taras22824/Visible-Offhand-Legacy)** — Backports third-person offhand item rendering to 1.12.2.
 * **[Watut Legacy](https://github.com/taras22824/What-Are-They-Up-To-WATUT-Legacy)** — Backports player typing, GUI interaction, and idle sleeping visual indicators.
 * **[Window Weather](https://github.com/taras22824/Window-Weather-Legacy)** — Backports dynamic rain, snow, frost, and breath condensation effects on glass.
